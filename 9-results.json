@@ -1,0 +1,411 @@
+{
+  "generated_at": "2026-12-02",
+  "fs_hz": 2000,
+  "channels": [
+    "jaw",
+    "lip",
+    "cheek",
+    "neck"
+  ],
+  "vocab": [
+    {
+      "key": "hammam",
+      "ar": "حمام",
+      "en": "bathroom"
+    },
+    {
+      "key": "anam",
+      "ar": "أنام",
+      "en": "sleep"
+    },
+    {
+      "key": "akl",
+      "ar": "أكل",
+      "en": "food"
+    },
+    {
+      "key": "ashrab",
+      "ar": "أشرب",
+      "en": "drink"
+    },
+    {
+      "key": "dawa",
+      "ar": "دواء",
+      "en": "medicine"
+    },
+    {
+      "key": "taaban",
+      "ar": "تعبان",
+      "en": "tired"
+    }
+  ],
+  "n_trials": 120,
+  "n_windows": 4820,
+  "n_features": 52,
+  "window_ms": 200,
+  "hop_ms": 50,
+  "accuracy_window_lda": 0.7548,
+  "accuracy_word_lda": 0.8333,
+  "accuracy_window_knn": 0.7073,
+  "per_word_recall": {
+    "hammam": 0.175,
+    "anam": 0.647,
+    "akl": 0.532,
+    "ashrab": 0.461,
+    "dawa": 0.386,
+    "taaban": 0.595,
+    "rest": 0.998
+  },
+  "confusion": {
+    "labels": [
+      "hammam",
+      "anam",
+      "akl",
+      "ashrab",
+      "dawa",
+      "taaban",
+      "rest"
+    ],
+    "matrix": [
+      [
+        70,
+        32,
+        50,
+        115,
+        55,
+        24,
+        54
+      ],
+      [
+        7,
+        233,
+        51,
+        4,
+        0,
+        7,
+        58
+      ],
+      [
+        13,
+        29,
+        149,
+        0,
+        4,
+        3,
+        82
+      ],
+      [
+        60,
+        19,
+        5,
+        175,
+        53,
+        5,
+        63
+      ],
+      [
+        50,
+        3,
+        54,
+        68,
+        139,
+        4,
+        42
+      ],
+      [
+        6,
+        69,
+        9,
+        0,
+        1,
+        238,
+        77
+      ],
+      [
+        1,
+        2,
+        2,
+        0,
+        0,
+        1,
+        2634
+      ]
+    ]
+  },
+  "snr_sweep": [
+    {
+      "snr_db": 0,
+      "accuracy": 0.7258,
+      "word_accuracy": 0.7833,
+      "windows": 2410
+    },
+    {
+      "snr_db": 5,
+      "accuracy": 0.7,
+      "word_accuracy": 0.6333,
+      "windows": 2410
+    },
+    {
+      "snr_db": 10,
+      "accuracy": 0.7577,
+      "word_accuracy": 0.85,
+      "windows": 2410
+    },
+    {
+      "snr_db": 15,
+      "accuracy": 0.7673,
+      "word_accuracy": 0.85,
+      "windows": 2410
+    },
+    {
+      "snr_db": 20,
+      "accuracy": 0.7645,
+      "word_accuracy": 0.8167,
+      "windows": 2410
+    }
+  ],
+  "channel_ablation": [
+    {
+      "channels": [
+        "jaw"
+      ],
+      "accuracy": 0.5872,
+      "word_accuracy": 0.0694,
+      "n_channels": 1
+    },
+    {
+      "channels": [
+        "jaw",
+        "lip"
+      ],
+      "accuracy": 0.6467,
+      "word_accuracy": 0.3889,
+      "n_channels": 2
+    },
+    {
+      "channels": [
+        "jaw",
+        "lip",
+        "neck"
+      ],
+      "accuracy": 0.6948,
+      "word_accuracy": 0.6111,
+      "n_channels": 3
+    },
+    {
+      "channels": [
+        "jaw",
+        "lip",
+        "cheek",
+        "neck"
+      ],
+      "accuracy": 0.7429,
+      "word_accuracy": 0.8472,
+      "n_channels": 4
+    }
+  ],
+  "stream": {
+    "sequence": [
+      "hammam",
+      "hammam",
+      "dawa",
+      "akl",
+      "ashrab",
+      "ashrab",
+      "dawa",
+      "hammam",
+      "akl",
+      "hammam",
+      "akl",
+      "taaban"
+    ],
+    "events": [
+      {
+        "t": 0.7,
+        "word": "ashrab",
+        "ar": "أشرب",
+        "conf": 0.595
+      },
+      {
+        "t": 1.05,
+        "word": "hammam",
+        "ar": "حمام",
+        "conf": 0.568
+      },
+      {
+        "t": 3.7,
+        "word": "ashrab",
+        "ar": "أشرب",
+        "conf": 0.7
+      },
+      {
+        "t": 3.85,
+        "word": "anam",
+        "ar": "أنام",
+        "conf": 0.536
+      },
+      {
+        "t": 4.05,
+        "word": "anam",
+        "ar": "أنام",
+        "conf": 0.45
+      },
+      {
+        "t": 4.25,
+        "word": "taaban",
+        "ar": "تعبان",
+        "conf": 0.528
+      },
+      {
+        "t": 5.9,
+        "word": "anam",
+        "ar": "أنام",
+        "conf": 0.634
+      },
+      {
+        "t": 6.55,
+        "word": "akl",
+        "ar": "أكل",
+        "conf": 0.48
+      },
+      {
+        "t": 6.9,
+        "word": "ashrab",
+        "ar": "أشرب",
+        "conf": 0.499
+      },
+      {
+        "t": 8.75,
+        "word": "akl",
+        "ar": "أكل",
+        "conf": 0.606
+      },
+      {
+        "t": 9.45,
+        "word": "akl",
+        "ar": "أكل",
+        "conf": 0.613
+      },
+      {
+        "t": 12.1,
+        "word": "hammam",
+        "ar": "حمام",
+        "conf": 0.479
+      },
+      {
+        "t": 12.4,
+        "word": "taaban",
+        "ar": "تعبان",
+        "conf": 0.628
+      },
+      {
+        "t": 12.55,
+        "word": "ashrab",
+        "ar": "أشرب",
+        "conf": 0.456
+      },
+      {
+        "t": 15.05,
+        "word": "hammam",
+        "ar": "حمام",
+        "conf": 0.611
+      },
+      {
+        "t": 18.0,
+        "word": "hammam",
+        "ar": "حمام",
+        "conf": 0.457
+      },
+      {
+        "t": 18.2,
+        "word": "ashrab",
+        "ar": "أشرب",
+        "conf": 0.485
+      },
+      {
+        "t": 20.75,
+        "word": "ashrab",
+        "ar": "أشرب",
+        "conf": 0.598
+      },
+      {
+        "t": 21.05,
+        "word": "hammam",
+        "ar": "حمام",
+        "conf": 0.628
+      },
+      {
+        "t": 22.35,
+        "word": "anam",
+        "ar": "أنام",
+        "conf": 0.566
+      },
+      {
+        "t": 23.7,
+        "word": "akl",
+        "ar": "أكل",
+        "conf": 0.559
+      },
+      {
+        "t": 24.2,
+        "word": "taaban",
+        "ar": "تعبان",
+        "conf": 0.456
+      },
+      {
+        "t": 26.35,
+        "word": "hammam",
+        "ar": "حمام",
+        "conf": 0.534
+      },
+      {
+        "t": 26.65,
+        "word": "hammam",
+        "ar": "حمام",
+        "conf": 0.537
+      },
+      {
+        "t": 26.8,
+        "word": "ashrab",
+        "ar": "أشرب",
+        "conf": 0.486
+      },
+      {
+        "t": 27.1,
+        "word": "taaban",
+        "ar": "تعبان",
+        "conf": 0.47
+      },
+      {
+        "t": 29.3,
+        "word": "akl",
+        "ar": "أكل",
+        "conf": 0.627
+      },
+      {
+        "t": 31.95,
+        "word": "taaban",
+        "ar": "تعبان",
+        "conf": 0.478
+      },
+      {
+        "t": 32.45,
+        "word": "hammam",
+        "ar": "حمام",
+        "conf": 0.452
+      },
+      {
+        "t": 32.6,
+        "word": "taaban",
+        "ar": "تعبان",
+        "conf": 0.462
+      }
+    ],
+    "words_sent": 12,
+    "words_detected_correct": 8,
+    "missed": 4,
+    "false_positives": 22,
+    "word_level_recall": 0.667,
+    "word_level_precision": 0.267
+  }
+}
